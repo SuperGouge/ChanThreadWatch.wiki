@@ -1,0 +1,1 @@
+There's a person, Tanami, who manages a website and reviews BBS/chan software, he's got a pretty comprehensive list of many different kinds of software, you could possibly use this as a way to implement other board styles for downloading of threads. http://9ch.in/overscript/
