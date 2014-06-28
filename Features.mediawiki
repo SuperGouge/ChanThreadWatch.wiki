@@ -1,0 +1,76 @@
+= Settings =
+=== Download Folder ===
+Sets the watched threads' download folder. Can be made relative.
+
+=== Custom User Agent ===
+Allows you to specify your own custom user agent that will be used when downloading. When not selected, it defaults to "Chan Thread Watch {Version}" where {Version} is the version used of the program.
+
+=== Settings Location ===
+You can choose between your %AppData% folder and the executable folder (where you ran the program).
+
+== General ==
+=== Save Thumbnails and Post-Process HTML ===
+This is the main option that allows you to archive threads. If you only wish to download images and do not care about having a locally-browsable version of your threads, you can uncheck this option.
+
+=== Verify Image Hashes ===
+'''''Only supported for some sites'''''
+
+Checks the image hash when downloading and retry if it doesn't match.
+
+=== Recursively Auto-Follow Child Threads ===
+'''''Only supported for some sites'''''
+
+When checked, the threads added by the Auto-Follow feature are also set with the Auto-Follow mode.
+
+=== Follow Threads Outside of the Current Board ===
+'''''Only supported for some sites'''''
+
+When unchecked, the [[Features#Auto-Follow|Auto-Follow]] feature will ignore threads that are not in the same board of the thread being watched.
+
+=== Automatically Check For Updates ===
+Periodically checks for new versions of the program and notifies you when you are not using the latest version.
+
+=== Enable Blacklist Wildcards ===
+Enables the use of wildcards in the blacklist. Check the [[Features#Blacklist|Blacklist]] feature to learn how to use them.
+
+=== Minimize to Tray ===
+When checked, the program will minimize to the system tray and display a [[Features#Tray Icon|tray icon]].
+
+== Naming and Structure ==
+=== Thread Folder Naming ===
+You can customize the naming scheme of your watched threads' folders here. When no option is checked, they will follow the default description naming scheme {Site}_{Board}_{[[Features#Use Slug in Thread Name|ThreadName]]}. Whenever a thread property is changed (Description, Category or Parent Thread Description), the program will try to rename the folder depending on the following settings.
+
+==== Description ====
+When checked, the folder is named after the thread's description.
+
+==== Category ====
+When checked, the folder is placed inside another folder named after the thread's category. 
+
+==== Parent Thread Description ====
+When checked, the thread's parent thread description is appended to the folder name using the specified format ("{Parent}" is replaced by the parent's description). This only applies to threads added by the [[Features#Auto-Follow|Auto-Follow]] feature.
+
+=== Sort Images by Poster ===
+'''''Only supported for some sites'''''
+
+Each image will be placed in a sub-folder named after the poster's name or ID when applicable.
+
+=== Use Original Filenames ===
+'''''Only supported for some sites'''''
+
+Images will be saved using their original filename instead of their sequentially generated number.
+
+=== Use Slug in Thread Name ===
+'''''Only supported for some sites'''''
+
+Allows you to include the slug in the thread's name used for the [[Features#Thread Folder Naming|default description]]. When unchecked, it defaults to the thread's ID.
+
+You can choose between three types:
+* Slug first (this-is-a-slug_123456789)
+* Thread ID first (123456789_this-is-a-slug)
+* Slug only (this-is-a-slug)
+
+= Planned Features =
+Here is a non-exhaustive list of planned features. You can also check the [https://github.com/SuperGouge/ChanThreadWatch/issues issue tracker] to find some other requested features.
+
+* Custom automatic description (thread title, creation date, etc.)
+* Support for more imageboards
