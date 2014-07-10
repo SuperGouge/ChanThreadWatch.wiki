@@ -1,3 +1,16 @@
+= Interface =
+== Watched Threads ==
+In the main part of the program, you can see a list of all your watched threads.
+=== Context Menu ===
+When you right-click on one or more threads, a menu with a list of possible actions is displayed.
+
+==== Blacklist ====
+Blacklisting a thread will prevent it from being added. It can be useful when using the [[Features#Auto-Follow|Auto-Follow]] feature to prevent a thread from being automatically re-added after its deletion.
+
+You can also blacklist threads manually by modifying the blacklist file in the [[Features#Settings Location|settings folder]] (one rule per line). A rule consists of either a thread's PageID or a wildcard definition if you [[Features#Enable Blacklist Wildcards|enabled them]]. For a detailed view of how this works, have a look at the image below:
+
+[[http://i.imgur.com/vhhMABc.png]]
+
 = Settings =
 === Download Folder ===
 Sets the watched threads' download folder. Can be made relative.
@@ -31,10 +44,13 @@ When unchecked, the [[Features#Auto-Follow|Auto-Follow]] feature will ignore thr
 Periodically checks for new versions of the program and notifies you when you are not using the latest version.
 
 === Enable Blacklist Wildcards ===
-Enables the use of wildcards in the blacklist. Check the [[Features#Blacklist|Blacklist]] feature to learn how to use them.
+Enables the use of wildcards in the blacklist. See the [[Features#Blacklist|Blacklist]] feature to learn how to use them.
 
 === Minimize to Tray ===
 When checked, the program will minimize to the system tray and display a [[Features#Tray Icon|tray icon]].
+
+=== Backup Thread List ===
+Enables the periodical backup of the thread list using the specified time interval in minutes. You can also use the "Backup Now" button to make a one-time backup. The backup is saved in the [[Features#Settings Location|settings folder]] next to the thread list with the appended file extension ".bak".
 
 == Naming and Structure ==
 === Thread Folder Naming ===
