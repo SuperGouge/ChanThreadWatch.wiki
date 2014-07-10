@@ -1,3 +1,15 @@
+### 1.11.0 (2014-Jul-10):
+- Added tray icon with various features.
+- Added minimize to tray option.
+- Added thread blacklisting.
+- Added thread list backup feature with custom interval.
+- Added Help button linking to wiki.
+- Improved security and feedback when trying to open a nonexistent folder.
+- Fixed some issues with window and columns sizes.
+- Fixed exception when adding thread or closing program with one-time download option on.
+- Fixed exception when adding an already existing thread.
+- Fixed exception when resurrecting dead posts.
+
 ### 1.10.5 (2014-May-30):
 - Quick fix for deleted posts' images.
 
