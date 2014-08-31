@@ -1,3 +1,7 @@
+### 1.11.1 (2014-Aug-31):
+- Restore Mono compatibility.
+- Fixed spoiler images' original filename not being retrieved.
+
 ### 1.11.0 (2014-Jul-10):
 - Added tray icon with various features.
 - Added minimize to tray option.
