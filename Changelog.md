@@ -142,6 +142,7 @@
 ### 1.2.3 (2009-Dec-25):
 - Restores 4chan and AnonIB support.
 - Custom link parsing and other code to allow for automatic downloading of multiple page threads (not implemented for any site at this time as I didn't find any I wanted to support).
+
 ### 1.2.2 (2009-Aug-22):
 - Download folder can be relative to the executable folder.
 - Settings and thread list can be saved in the executable folder instead of the application data folder.
