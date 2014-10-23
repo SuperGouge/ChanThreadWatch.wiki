@@ -1,3 +1,10 @@
+### 1.11.2 (2014-Oct-23):
+- Added download speed limiter.
+- Added option to prevent backup when current size is smaller.
+- Slugs can now be retrieved even when not contained in the URL (e.g. auto-followed links).
+- Fixed URLs pointing to local files not working when the filename contained hashes.
+- Fixed threads.txt becoming empty on rare occasions.
+
 ### 1.11.1 (2014-Aug-31):
 - Restore Mono compatibility.
 - Fixed spoiler images' original filename not being retrieved.
