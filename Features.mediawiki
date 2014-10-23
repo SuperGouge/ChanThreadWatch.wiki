@@ -49,8 +49,8 @@ Enables the use of wildcards in the blacklist. See the [[Features#Blacklist|Blac
 === Minimize to Tray ===
 When checked, the program will minimize to the system tray and display a [[Features#Tray Icon|tray icon]].
 
-=== Backup Thread List ===
-Enables the periodical backup of the thread list using the specified time interval in minutes. You can also use the "Backup Now" button to make a one-time backup. The backup is saved in the [[Features#Settings Location|settings folder]] next to the thread list with the appended file extension ".bak".
+=== Maximum Download Speed ===
+Sets the maximum download speed in kilobytes per second (in reality kibibytes per second). A value of zero equals to an unlimited download speed.
 
 == Naming and Structure ==
 === Thread Folder Naming ===
@@ -84,6 +84,13 @@ You can choose between three types:
 * Slug first (this-is-a-slug_123456789)
 * Thread ID first (123456789_this-is-a-slug)
 * Slug only (this-is-a-slug)
+
+== Backup ==
+=== Backup Thread List ===
+Enables the periodical backup of the thread list using the specified time interval in minutes. You can also use the "Backup Now" button to make a one-time backup. The backup is saved in the [[Features#Settings Location|settings folder]] next to the thread list with the appended file extension ".bak".
+
+=== Do Not Backup if Current Size is Smaller ===
+Enabling this option prevents backups to be made if the current size of the thread list is smaller than the current backup size. This is useful if you inadvertently deleted threads or in case a bug wipes out your thread list.
 
 = Planned Features =
 Here is a non-exhaustive list of planned features. You can also check the [https://github.com/SuperGouge/ChanThreadWatch/issues issue tracker] to find some other requested features.
