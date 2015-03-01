@@ -1,3 +1,10 @@
+### 1.12.0 (2015-Mar-01):
+- Added support for archive sites using Fuuka or FoolFuuka.
+- Now remembers columns order and sort order.
+- Sorted categories list alphabetically.
+- Fixed categories not being properly updated when adding threads from the clipboard.
+- Fixed window size being scaled every run on some screens.
+
 ### 1.11.2 (2014-Oct-23):
 - Added download speed limiter.
 - Added option to prevent backup when current size is smaller.
