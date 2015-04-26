@@ -1,3 +1,11 @@
+### 1.13.0 (2015-Apr-26):
+- Made application DPI-aware.
+- Added full support for 8chan.
+- Updated archive sites.
+- Greatly improved startup speed and responsiveness.
+- Fixed window size saving when closing while minimized or maximized.
+- Fixed rare NullReferenceException.
+
 ### 1.12.0 (2015-Mar-01):
 - Added support for archive sites using Fuuka or FoolFuuka.
 - Now remembers columns order and sort order.
