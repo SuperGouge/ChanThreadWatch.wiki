@@ -1,3 +1,9 @@
+### 1.14.0 (2015-Aug-08):
+- Added downloaded thread reparsing capabilities.
+- Added window title customization.
+- Added option to move completed threads after removing them.
+- Fixed 8chan long original filenames truncation.
+
 ### 1.13.0 (2015-Apr-26):
 - Made application DPI-aware.
 - Added full support for 8chan.
