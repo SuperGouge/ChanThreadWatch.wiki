@@ -1,3 +1,8 @@
+### 1.15.0 (2016-Oct-14):
+- Added support for endchan.xyz.
+- Updated support for archives.
+- Fixed category directory change detection.
+
 ### 1.14.0 (2015-Aug-08):
 - Added downloaded thread reparsing capabilities.
 - Added window title customization.
