@@ -1,3 +1,6 @@
+### 1.15.1 (2016-Oct-15):
+- Fixed 4chan images retrieval.
+
 ### 1.15.0 (2016-Oct-14):
 - Added support for endchan.xyz.
 - Updated support for archives.
