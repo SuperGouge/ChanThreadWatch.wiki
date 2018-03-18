@@ -1,3 +1,12 @@
+### 1.16.0 (2018-Mar-18):
+- Added bulk thread editing.
+- Fixed image download for archived.moe.
+- Improved handling of download directory collision.
+- Fixed Fuuka sites parsing.
+- Fixed RebeccaBlackTech.
+- Fixed category combo box updating.
+- Fixed check interval combo box on edit dialog.
+
 ### 1.15.1 (2016-Oct-15):
 - Fixed 4chan images retrieval.
 
