@@ -1,3 +1,7 @@
+### 1.17.0 (2018-Nov-21):
+- Added support for new 4chan domain 4channel.org.
+- Fixed crash with TypeLoadException on Mono.
+
 ### 1.16.0 (2018-Mar-18):
 - Added bulk thread editing.
 - Fixed image download for archived.moe.
