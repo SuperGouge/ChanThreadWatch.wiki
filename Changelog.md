@@ -1,3 +1,8 @@
+### 1.17.1 (2019-Jan-13):
+- Fixed downloading error when using a download speed limit.
+- Fixed Move on Remove Completed for threads with a category.
+- Fixed auto-update on supported environments.
+
 ### 1.17.0 (2018-Nov-21):
 - Added support for new 4chan domain 4channel.org.
 - Fixed crash with TypeLoadException on Mono.
